@@ -77,7 +77,6 @@ export const site: SiteConfig = {
     {
       id: "prozis-shop",
       title: "Shop My Prozis Favorites",
-      description: "Sportswear & supplements · I earn a commission",
       href: "https://prozis.com/258zx",
       icon: "shopping",
       enabled: true,

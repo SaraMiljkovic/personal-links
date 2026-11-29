@@ -109,15 +109,14 @@ body {
 }
 
 .link-card[data-featured] {
-  background: var(--foreground);
-  border-color: var(--foreground);
-  color: var(--surface);
+  background: #efd2da;
+  border-color: var(--pink);
+  color: #452730;
 }
 
 .link-copy { flex: 1; min-width: 0; }
 .link-title { display: block; font-weight: 750; letter-spacing: -.035em; }
 .link-description { display: block; color: var(--muted); font-size: .875rem; }
-.link-card[data-featured] .link-description { color: #dfdbd5; }
 
 .link-icon {
   display: grid;
@@ -129,7 +128,7 @@ body {
   background: var(--background);
 }
 
-.link-card[data-featured] .link-icon { background: #3d3b38; }
+.link-card[data-featured] .link-icon { background: #f8e7eb; }
 .link-arrow { flex: none; color: currentColor; }
 
 .editorial {
@@ -253,7 +252,7 @@ body {
 @media (hover: hover) {
   .socials :is(a, button):hover, .action:hover { background: #e6e7df; }
   .link-card:hover { border-color: var(--secondary); }
-  .link-card[data-featured]:hover { background: #3a3734; }
+  .link-card[data-featured]:hover { background: #e9c3ce; }
   @media (prefers-reduced-motion: no-preference) {
     .link-card:hover .link-arrow { transform: translate(2px, -2px); }
     .link-card[href^="#"]:hover .link-arrow { transform: translate(2px, 2px); }
