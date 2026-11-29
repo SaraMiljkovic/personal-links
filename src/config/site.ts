@@ -58,7 +58,7 @@ export const site: SiteConfig = {
   profile: {
     name: "Sara Miljkovic",
     displayName: "saritakiii",
-    username: "@sara_miljkovicc",
+    username: "@saritakiii_",
     bio: "Fitness · Pilates · STEM · Lifestyle",
     tagline: "a girl in her 20s trying to figure life out.",
     photoPath: "/images/sara-profile.webp",
@@ -70,21 +70,21 @@ export const site: SiteConfig = {
   },
   businessEmail: "saramiljkovicbiz2@gmail.com",
   socials: {
-    instagram: { id: "social-instagram", title: "Instagram", href: "https://www.instagram.com/sara_miljkovicc/", icon: "instagram", enabled: true },
+    instagram: { id: "social-instagram", title: "Instagram", href: "https://www.instagram.com/saritakiii_/", icon: "instagram", enabled: true },
     tiktok: { id: "social-tiktok", title: "TikTok", href: "https://www.tiktok.com/@saritakiii", icon: "tiktok", enabled: true },
   },
   mainLinks: [
-    { id: "main-instagram", title: "Instagram", description: "Follow my everyday moments", social: "instagram", icon: "instagram", enabled: true },
-    { id: "main-contact", title: "Business Inquiries", description: "Let's work together", contact: true, icon: "email", enabled: true },
     {
       id: "prozis-shop",
       title: "Shop My Prozis Favorites",
-      description: "My favorite fitness & lifestyle essentials",
-      href: "",
+      description: "Sportswear & supplements · I earn a commission",
+      href: "https://prozis.com/258zx",
       icon: "shopping",
-      enabled: false,
+      enabled: true,
       featured: true,
     },
+    { id: "main-instagram", title: "Instagram", description: "Follow my everyday moments", social: "instagram", icon: "instagram", enabled: true },
+    { id: "main-contact", title: "Business Inquiries", description: "Let's work together", contact: true, icon: "email", enabled: true },
     {
       id: "main-collaborations",
       title: "Brand Collaborations",
