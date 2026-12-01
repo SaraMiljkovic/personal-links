@@ -14,7 +14,7 @@ export function FavouritesDisclosure({ title, children, icon = "shopping" }: { t
       <button
         type="button"
         className={`link-card ${styles.toggle}`}
-        data-featured
+        data-featured={icon === "shopping" || undefined}
         aria-expanded={expanded}
         aria-controls={panelId}
         onClick={() => setExpanded((open) => !open)}

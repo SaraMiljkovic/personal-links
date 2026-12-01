@@ -35,6 +35,7 @@ export default function Home() {
         <ProfileHeader profile={site.profile} />
         <nav className="content-section primary-links link-list" aria-label={site.labels.links}>
           <ShopFavourites products={favouriteProducts} fallbackUrl={prozisAffiliateUrl} />
+          <div id="kitchen"><RecipeCollection /></div>
           {mainLinks.length > 0 && <LinksList links={mainLinks} />}
         </nav>
         <EditorialPhoto {...site.editorial} />
@@ -45,9 +46,6 @@ export default function Home() {
           </section>
         )}
         {discounts.length > 0 && <DiscountSection title={site.labels.discounts} discounts={discounts} />}
-        <section className="content-section" id="kitchen" aria-label="Από την κουζίνα μου">
-          <RecipeCollection />
-        </section>
       </main>
       <footer className="footer">
         <p>© {new Date().getFullYear()} {site.profile.name}</p>
