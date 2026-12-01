@@ -1,0 +1,16 @@
+.photo img { object-fit: cover; }
+.details { gap: .35rem; }
+.action { display: block; min-height: 36px; padding-block: .4rem; width: fit-content; font-weight: 650; font-size: .875rem; text-decoration: underline; text-underline-offset: .2em; }
+.recipe { width: 100%; }
+.recipe summary { display: list-item; cursor: pointer; }
+.recipe summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.variant { margin-block: .8rem; font-size: .875rem; overflow-wrap: anywhere; }
+.variant h4,.label { font-weight: 750; }
+.label { margin-top: .75rem; }
+.variant ul,.variant ol { padding-inline-start: 1.15rem; }
+.variant ul { list-style: disc; }
+.variant ol { list-style: decimal; }
+.variant li { margin-block: .25rem; }
+.variant dl { margin-top: .35rem; }
+.variant dl div { display: flex; flex-wrap: wrap; gap: .25rem; }
+.variant dd { font-weight: 650; }
