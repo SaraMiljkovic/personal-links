@@ -2,7 +2,9 @@ import { EditorialPhoto } from "@/src/components/EditorialPhoto";
 import { DiscountSection } from "@/src/components/DiscountSection";
 import { hasDestination, isWebUrl, LinksList, SocialLinks } from "@/src/components/Links";
 import { ProfileHeader } from "@/src/components/ProfileHeader";
-import { site, type ContactEntry, type LinkEntry } from "@/src/config/site";
+import { ShopFavourites } from "@/src/components/ShopFavourites";
+import { favouriteProducts } from "@/src/config/favourites";
+import { prozisAffiliateUrl, site, type ContactEntry, type LinkEntry } from "@/src/config/site";
 
 export default function Home() {
   const socials = Object.values(site.socials).filter(hasDestination);
@@ -25,17 +27,15 @@ export default function Home() {
     return hasDestination(destination) ? [{ ...entry, href: destination.href }] : [];
   });
   const contact = mainLinks.find((entry) => "email" in entry);
-  const hasContent = socials.length || mainLinks.length || collaborations.length || discounts.length;
 
   return (
     <div className="site-shell">
       <main>
         <ProfileHeader profile={site.profile} />
-        {mainLinks.length > 0 && (
-          <nav className="content-section primary-links" aria-label={site.labels.links}>
-            <LinksList links={mainLinks} />
-          </nav>
-        )}
+        <nav className="content-section primary-links link-list" aria-label={site.labels.links}>
+          <ShopFavourites products={favouriteProducts} fallbackUrl={prozisAffiliateUrl} />
+          {mainLinks.length > 0 && <LinksList links={mainLinks} />}
+        </nav>
         <EditorialPhoto {...site.editorial} />
         {collaborations.length > 0 && (
           <section className="content-section" id="collaborations" aria-labelledby="collaborations-title">
@@ -44,7 +44,6 @@ export default function Home() {
           </section>
         )}
         {discounts.length > 0 && <DiscountSection title={site.labels.discounts} discounts={discounts} />}
-        {!hasContent && site.labels.empty && <p className="empty-state">{site.labels.empty}</p>}
       </main>
       <footer className="footer">
         <p>© {new Date().getFullYear()} {site.profile.name}</p>

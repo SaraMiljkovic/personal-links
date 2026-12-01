@@ -54,6 +54,8 @@ type SiteConfig = {
   editorial: { photoPath: string; alt: string; caption: string };
 };
 
+export const prozisAffiliateUrl = "https://prozis.com/258zx";
+
 export const site: SiteConfig = {
   profile: {
     name: "Sara Miljkovic",
@@ -74,14 +76,6 @@ export const site: SiteConfig = {
     tiktok: { id: "social-tiktok", title: "TikTok", href: "https://www.tiktok.com/@saritakiii", icon: "tiktok", enabled: true },
   },
   mainLinks: [
-    {
-      id: "prozis-shop",
-      title: "Shop My Prozis Favorites",
-      href: "https://prozis.com/258zx",
-      icon: "shopping",
-      enabled: true,
-      featured: true,
-    },
     { id: "main-instagram", title: "Instagram", description: "Follow my everyday moments", social: "instagram", icon: "instagram", enabled: true },
     { id: "main-contact", title: "Business Inquiries", description: "Let's work together", contact: true, icon: "email", enabled: true },
     {
